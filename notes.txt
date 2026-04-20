@@ -1,0 +1,12 @@
+I want to build a Portal , with great UI. Where easy of Use is all I need.And I should be able to change any value, I want everything to be stored in real time. Everything should be saved and restored.
+
+I also need a export feature where I can export the entire sheet or particular tabs
+
+I need to create login credentials (supabase integrated). I want that I upload my data sheet as excel and I can revive these informations:
+
+SO, the excel sheet has multiple tabs. All the tabs should be showcased in a way where anybody can understand it. Another is, that my tabs already has formulas applied and you have study and understand those formulas and keep them intact.
+
+You have to understand that there is my first tab called "Inputs" whenever i change any value there, it should reflect everywhere. Formulas are appplied alread and it works well in excel but I need it live.
+
+Can you do it?
+Can you please make the changes for me and give me final zip file consisting of all the code, I need it to be highly secure and functional, as this consists of cost and key data.

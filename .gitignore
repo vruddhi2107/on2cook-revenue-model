@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+*.local
+.DS_Store
+Thumbs.db
+tailwind.config.js
+schema.sql
+vite.config.js
+postcss.config.js
